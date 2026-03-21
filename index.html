@@ -1,40 +1,206 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>쿠팡이츠 친구초대 | 혜택 안내</title>
+    <meta name="description" content="쿠팡이츠 친구초대 링크 안내 페이지. 추천인 혜택과 가입 방법을 확인하세요.">
+    <meta name="naver-site-verification" content="a65939d027e3b0293ee9bcddd381c88607b67396" />
+    <meta name="google-site-verification" content="kQ1Cw1KSdCUJ6tL939ze5QJc3Rma9WXtosoDVVNTsBY" />
+    <style>
+        /* 폰트 및 컬러 변수 설정 */
+        :root {
+            --eats-blue: #00AEEF;
+            --light-blue: #F0F9FF;
+            --accent-pink: #FF8E9E; /* 귀여운 포인트를 위한 핑크 */
+            --text-dark: #2D3436;
+            --white: #ffffff;
+            --shadow: 0 15px 35px rgba(0, 174, 239, 0.1);
+        }
 
-<title>쿠팡이츠 친구초대 | 쿠팡이츠 추천인 링크 안내</title>
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            background-color: #F7FAFC;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
 
-<meta name="description" content="쿠팡이츠 친구초대 링크 안내 페이지. 쿠팡이츠 추천인 링크와 가입 방법을 간단히 확인할 수 있습니다.">
+        .container {
+            max-width: 460px;
+            width: 100%;
+            background: var(--white);
+            border-radius: 40px; /* 더 둥글게 수정 */
+            padding: 50px 30px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            border: 2px solid var(--light-blue);
+        }
 
-<meta name="naver-site-verification" content="a65939d027e3b0293ee9bcddd381c88607b67396" />
-<meta name="google-site-verification" content="kQ1Cw1KSdCUJ6tL939ze5QJc3Rma9WXtosoDVVNTsBY" />
+        .icon-box {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
 
-<link rel="stylesheet" href="style.css">
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 1.7rem;
+            color: var(--eats-blue);
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .intro-text {
+            font-size: 0.95rem;
+            color: #636E72;
+            margin-bottom: 35px;
+        }
+
+        /* 메인 가입 버튼 */
+        .join-btn {
+            display: block;
+            background: linear-gradient(135deg, #00AEEF 0%, #008CBE 100%);
+            color: white;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0, 174, 239, 0.25);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .join-btn:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 25px rgba(0, 174, 239, 0.35);
+        }
+
+        .description {
+            font-size: 0.85rem;
+            color: #B2BEC3;
+            margin-bottom: 45px;
+        }
+
+        /* 관련글 섹션 */
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            text-align: left;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 20px;
+            background: var(--accent-pink);
+            margin-right: 10px;
+            border-radius: 10px;
+        }
+
+        .card-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            background: var(--light-blue);
+            padding: 18px;
+            border-radius: 22px;
+            text-decoration: none;
+            color: var(--text-dark);
+            transition: all 0.2s;
+            text-align: left;
+            border: 1px solid transparent;
+        }
+
+        .card:hover {
+            background: var(--white);
+            border-color: var(--eats-blue);
+            transform: translateX(8px);
+        }
+
+        .card-emoji {
+            font-size: 1.4rem;
+            margin-right: 15px;
+        }
+
+        .card-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-name {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #2D3436;
+        }
+
+        .card-sub {
+            font-size: 0.8rem;
+            color: #636E72;
+            margin-top: 2px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #DFE6E9;
+        }
+    </style>
 </head>
-
 <body>
 
 <div class="container">
+    <div class="icon-box">🎁</div>
+    <h1>쿠팡이츠 친구초대</h1>
+    <p class="intro-text">맛있는 음식을 더 가볍게!<br>지금 초대 링크로 가입하고 혜택을 받으세요.</p>
 
-<h1>쿠팡이츠 친구초대</h1>
+    <a class="join-btn" href="https://share.coupangeats.com/nTce9iGSd1b" target="_blank">
+        초대 링크로 가입하기 🚀
+    </a>
+    <p class="description">
+        위 링크를 통해 가입 시 추천인 프로그램이 자동 적용됩니다.
+    </p>
 
-<a class="join-btn" href="https://share.coupangeats.com/nTce9iGSd1b" target="_blank">
-쿠팡이츠 친구초대 링크로 가입하기
-</a>
+    <h2 class="section-title">쿠팡이츠 꿀팁 모음</h2>
+    <div class="card-list">
+        <a href="https://blog.naver.com/cylony/223830703213" class="card" target="_blank">
+            <span class="card-emoji">💰</span>
+            <div class="card-info">
+                <span class="card-name">5,000원 할인 혜택 정리</span>
+                <span class="card-sub">이벤트 참여 방법 자세히 보기</span>
+            </div>
+        </a>
+        <a href="https://eats.xn--hy1bx66a1wdl2ac5d.com/" class="card" target="_blank">
+            <span class="card-emoji">🚲</span>
+            <div class="card-info">
+                <span class="card-name">배달파트너 초대코드</span>
+                <span class="card-sub">수익 창출을 위한 파트너 가이드</span>
+            </div>
+        </a>
+    </div>
 
-<p class="description">
-위 링크를 통해 쿠팡이츠에 가입하면 친구초대 추천인 프로그램 혜택을 받을 수 있습니다.
-</p>
-
-<h2>쿠팡이츠 추천인 안내</h2>
-
-<p>
-쿠팡이츠 친구초대 링크를 통해 가입하면 추천인 프로그램이 적용될 수 있습니다.
-쿠팡이츠 앱 설치 후 가입을 진행하면 됩니다.
-</p>
-
+    <p class="footer">© 2026 Coupang Eats Guide</p>
 </div>
 
 </body>
